@@ -1167,9 +1167,9 @@
         "taboo": [
           "Envy",
           "Want",
-          "Other",
+          "Rival",
           "Green",
-          "Feeling"
+          "Attention"
         ],
         "difficulty": "hard"
       },
@@ -2573,7 +2573,7 @@
           "Zaman",
           "Akrep",
           "Tik tak",
-          "Vakit",
+          "Yelkovan",
           "Duvar"
         ],
         "difficulty": "easy"
@@ -3305,7 +3305,7 @@
           "Ekmek",
           "Peynir",
           "Dilim",
-          "Öğle",
+          "Tost",
           "Salam"
         ],
         "difficulty": "medium"
@@ -3339,10 +3339,10 @@
         "target": "Kıskanç",
         "taboo": [
           "Haset",
-          "İstemek",
-          "Başkası",
+          "Kıyaslamak",
+          "Sevgili",
           "Çekememek",
-          "Duygu"
+          "İmrenmek"
         ],
         "difficulty": "hard"
       },
@@ -3508,7 +3508,7 @@
         "taboo": [
           "Çarpmak",
           "Mor",
-          "Ten",
+          "Düşmek",
           "Acımak",
           "İz"
         ],
@@ -3582,7 +3582,7 @@
           "Açmak",
           "Dönmek",
           "Metal",
-          "Eklem"
+          "Gıcırdamak"
         ],
         "difficulty": "hard"
       },
@@ -3986,11 +3986,11 @@
         "id": "s151",
         "target": "Pazarlık",
         "taboo": [
-          "Fiyat",
+          "Pazar",
           "İndirim",
           "Satıcı",
           "Ucuz",
-          "Kapalı Çarşı"
+          "Son fiyat"
         ],
         "difficulty": "medium"
       },
@@ -4118,9 +4118,9 @@
         "id": "s162",
         "target": "Kumbara",
         "taboo": [
-          "Para",
+          "Harçlık",
           "Biriktirmek",
-          "Domuz",
+          "Bozuk para",
           "Kırmak",
           "Çocuk"
         ],
@@ -4204,9 +4204,9 @@
         "taboo": [
           "Soru",
           "Öğrenmek",
-          "Kedi",
-          "Bilmek",
-          "İstek"
+          "Kurcalamak",
+          "Acaba",
+          "Araştırmak"
         ],
         "difficulty": "hard"
       },
@@ -4260,7 +4260,7 @@
       },
       {
         "id": "s174",
-        "target": "Elektrik Kesintisi",
+        "target": "Elektrik kesintisi",
         "taboo": [
           "Karanlık",
           "Mum",
@@ -4301,7 +4301,7 @@
           "Çekmek",
           "Mont",
           "Pantolon",
-          "Dişli",
+          "Açmak",
           "Kapatmak"
         ],
         "difficulty": "hard"
@@ -4337,7 +4337,7 @@
           "Gizli",
           "Saklamak",
           "Söylememek",
-          "Kimse",
+          "Güven",
           "Tutmak"
         ],
         "difficulty": "hard"
@@ -5743,7 +5743,7 @@
           "Verwechseln",
           "Zwilling",
           "Aussehen",
-          "Person"
+          "Ebenbild"
         ],
         "difficulty": "hard"
       },
@@ -7806,9 +7806,9 @@
         "taboo": [
           "Nombre",
           "Mismo",
-          "Igual",
+          "Confundir",
           "Llamarse",
-          "Persona"
+          "Compartir"
         ],
         "difficulty": "hard"
       },
@@ -7817,7 +7817,7 @@
         "target": "Vergüenza ajena",
         "taboo": [
           "Incómodo",
-          "Otro",
+          "Ridículo",
           "Bochorno",
           "Rojo",
           "Sentir"
@@ -13139,7 +13139,7 @@
           "Heart",
           "Tap",
           "Post",
-          "Approve"
+          "Click"
         ],
         "difficulty": "easy"
       },
@@ -13497,8 +13497,8 @@
         "taboo": [
           "Feed",
           "Recommend",
-          "App",
-          "Decides",
+          "TikTok",
+          "For You",
           "Math"
         ],
         "difficulty": "hard"
@@ -13613,7 +13613,7 @@
       },
       {
         "id": "net048",
-        "target": "Airdrop",
+        "target": "AirDrop",
         "taboo": [
           "Send",
           "Apple",
@@ -13630,7 +13630,7 @@
           "Link",
           "Trick",
           "Song",
-          "Video",
+          "Rick Astley",
           "Prank"
         ],
         "difficulty": "hard"
@@ -13906,7 +13906,7 @@
           "Transformation",
           "Before and After",
           "Puberty",
-          "Better",
+          "Makeover",
           "Attractive"
         ],
         "difficulty": "hard"
@@ -13991,7 +13991,7 @@
           "Batarya",
           "Kablo",
           "Fiş",
-          "Güç",
+          "Telefon",
           "Priz"
         ],
         "difficulty": "easy"
@@ -14232,7 +14232,7 @@
           "Kışkırtmak",
           "Sinir",
           "İnternet",
-          "Tuzak"
+          "Dalga geçmek"
         ],
         "difficulty": "medium"
       },
@@ -14242,7 +14242,7 @@
         "taboo": [
           "Film",
           "Son",
-          "Açıklamak",
+          "Söylemek",
           "Uyarı",
           "Dizi"
         ],
@@ -14410,8 +14410,8 @@
         "taboo": [
           "Akış",
           "Önermek",
-          "Uygulama",
-          "Karar",
+          "TikTok",
+          "Keşfet",
           "Matematik"
         ],
         "difficulty": "hard"
@@ -15264,7 +15264,7 @@
           "Feed",
           "Empfehlen",
           "TikTok",
-          "Entscheiden",
+          "Für dich",
           "Mathematik"
         ],
         "difficulty": "hard"
@@ -15277,7 +15277,7 @@
           "Profil",
           "Dating",
           "Identität",
-          "Fisch"
+          "Täuschung"
         ],
         "difficulty": "hard"
       },
@@ -15345,7 +15345,7 @@
         "id": "net040",
         "target": "Kommentarspalte",
         "taboo": [
-          "Unter",
+          "Diskussion",
           "Meinung",
           "Streit",
           "Lesen",
@@ -15577,7 +15577,7 @@
           "Verbinden",
           "Kopfhörer",
           "Lautsprecher",
-          "Zahn"
+          "Koppeln"
         ],
         "difficulty": "medium"
       },
@@ -16202,7 +16202,7 @@
           "Feed",
           "Matemáticas",
           "Redes",
-          "Decidir"
+          "TikTok"
         ],
         "difficulty": "hard"
       },
@@ -16250,7 +16250,7 @@
           "Ex",
           "Eliminar",
           "Molestar",
-          "Adiós"
+          "Mensajes"
         ],
         "difficulty": "hard"
       },
@@ -18050,8 +18050,8 @@
         "taboo": [
           "Feed",
           "Recomendar",
-          "Matemática",
-          "Decidir",
+          "Engajamento",
+          "Para você",
           "Rede social"
         ],
         "difficulty": "hard"
@@ -19878,7 +19878,7 @@
           "Tatlı",
           "Kavanoz",
           "Kahvaltı",
-          "Akışkan"
+          "Tahin"
         ],
         "difficulty": "easy"
       },
@@ -19925,7 +19925,7 @@
           "Yumurta",
           "Domates",
           "Biber",
-          "Tava",
+          "Soğan",
           "Kahvaltı"
         ],
         "difficulty": "medium"
@@ -19974,7 +19974,7 @@
           "Kurutulmuş",
           "Baharatlı",
           "Tuzlu",
-          "Dana"
+          "Çemen"
         ],
         "difficulty": "medium"
       },
@@ -20141,7 +20141,7 @@
           "Patates",
           "Kaşar",
           "Tereyağı",
-          "Sokak",
+          "Ortaköy",
           "Ezmek"
         ],
         "difficulty": "medium"
@@ -20332,9 +20332,9 @@
         "taboo": [
           "Rakı",
           "Tabak",
-          "Önce",
+          "Haydari",
           "Soğuk",
-          "Paylaşmak"
+          "Meyhane"
         ],
         "difficulty": "hard"
       },
@@ -23321,7 +23321,7 @@
         "id": "fd036",
         "target": "Magret de canard",
         "taboo": [
-          "Canard",
+          "Poêle",
           "Sud-Ouest",
           "Rosé",
           "Grillé",
@@ -25319,7 +25319,7 @@
           "Two",
           "Follow-up",
           "Franchise",
-          "Again"
+          "Movie"
         ],
         "difficulty": "easy"
       },
@@ -25797,8 +25797,8 @@
         "taboo": [
           "Flawed",
           "Hero",
-          "Bad",
-          "Good",
+          "Deadpool",
+          "Villain",
           "Morally Gray"
         ],
         "difficulty": "hard"
@@ -26084,8 +26084,8 @@
         "target": "Remake",
         "taboo": [
           "Original",
-          "New",
-          "Again",
+          "Adaptation",
+          "Director",
           "Reboot",
           "Classic"
         ],
@@ -26122,8 +26122,8 @@
           "Biography",
           "True Story",
           "Life",
-          "Famous",
-          "Person"
+          "Celebrity",
+          "Actor"
         ],
         "difficulty": "hard"
       },
@@ -26412,7 +26412,7 @@
           "Seri",
           "Bölüm",
           "Sonraki",
-          "Yeniden"
+          "Üçleme"
         ],
         "difficulty": "easy"
       },
@@ -26854,7 +26854,7 @@
         "taboo": [
           "Senaryo",
           "Hikaye",
-          "Kelime",
+          "Dizi",
           "Yazar",
           "Diyalog"
         ],
@@ -26888,7 +26888,7 @@
         "id": "mv060",
         "target": "Kült Film",
         "taboo": [
-          "Eski",
+          "Replik",
           "Hayran",
           "Klasik",
           "Efsane",
@@ -32081,7 +32081,7 @@
           "Star",
           "Public",
           "Spotlight",
-          "Recognized"
+          "Paparazzi"
         ],
         "difficulty": "medium"
       },
@@ -33018,7 +33018,7 @@
           "Megastar",
           "Öpücük",
           "Pop",
-          "Kıpır"
+          "Şımarık"
         ],
         "difficulty": "medium"
       },
@@ -33026,11 +33026,11 @@
         "id": "pc025",
         "target": "Queen",
         "taboo": [
-          "Mercury",
+          "We Will Rock You",
           "Grup",
-          "Bohemian",
+          "Bohemian Rhapsody",
           "Rock",
-          "Freddie"
+          "Freddie Mercury"
         ],
         "difficulty": "medium"
       },
@@ -33363,9 +33363,9 @@
         "target": "Bis",
         "taboo": [
           "Tekrar",
-          "Kalabalık",
+          "Seyirci",
           "Alkış",
-          "Geri",
+          "Bir daha",
           "Konser"
         ],
         "difficulty": "hard"
@@ -33377,7 +33377,7 @@
           "Arabesk",
           "Şarkıcı",
           "Hüzün",
-          "Hayran",
+          "Baba",
           "Meyhane"
         ],
         "difficulty": "hard"
@@ -33756,13 +33756,13 @@
       },
       {
         "id": "pc086",
-        "target": "Aşık Veysel",
+        "target": "Âşık Veysel",
         "taboo": [
           "Saz",
           "Kör",
           "Sivas",
           "Türkü",
-          "Uzun İnce Bir Yol"
+          "Uzun İnce Bir Yoldayım"
         ],
         "difficulty": "hard"
       },
@@ -37074,7 +37074,7 @@
         "target": "Playback",
         "taboo": [
           "Chanter",
-          "Faux",
+          "Micro",
           "Lèvres",
           "Enregistrement",
           "Concert"
@@ -38025,7 +38025,7 @@
           "Futebol",
           "Real Madrid",
           "Flamengo",
-          "Racismo",
+          "Drible",
           "Dancinha"
         ],
         "difficulty": "medium"
@@ -39621,7 +39621,7 @@
         "target": "MSN Messenger",
         "taboo": [
           "Sohbet",
-          "Dürtmek",
+          "Titreşim",
           "Durum",
           "Çevrimiçi",
           "Liste"
@@ -39659,7 +39659,7 @@
           "Film",
           "Çekmek",
           "Flaş",
-          "Banyo",
+          "Polaroid",
           "Poz"
         ],
         "difficulty": "medium"
@@ -39792,7 +39792,7 @@
           "Karamel",
           "Atıştırmak",
           "Tatlı",
-          "Kaplı"
+          "Bisküvi"
         ],
         "difficulty": "medium"
       },
@@ -42469,7 +42469,7 @@
           "PlayStation",
           "Cajas",
           "Frutas",
-          "Zorro",
+          "Girar",
           "Saltar"
         ],
         "difficulty": "medium"
@@ -42536,7 +42536,7 @@
       },
       {
         "id": "tb089",
-        "target": "Blackberry",
+        "target": "BlackBerry",
         "taboo": [
           "Teclado",
           "Celular",
@@ -43696,7 +43696,7 @@
           "Salvar",
           "Quadrado",
           "Arquivo",
-          "Antigo"
+          "Drive"
         ],
         "difficulty": "easy"
       },
@@ -44092,7 +44092,7 @@
           "Música",
           "Baixar",
           "Som",
-          "Antigo"
+          "Nokia"
         ],
         "difficulty": "medium"
       },
@@ -44103,7 +44103,7 @@
           "Abrir",
           "Fechar",
           "Motorola",
-          "Antigo",
+          "Razr",
           "Tampa"
         ],
         "difficulty": "medium"
@@ -44235,7 +44235,7 @@
           "Filme",
           "Globo",
           "Televisão",
-          "Tarde",
+          "Depois do almoço",
           "Clássico"
         ],
         "difficulty": "medium"
@@ -44377,7 +44377,7 @@
         "target": "Atari",
         "taboo": [
           "Videogame",
-          "Antigo",
+          "River Raid",
           "Joystick",
           "Pixel",
           "Console"
@@ -44560,7 +44560,7 @@
           "Celular",
           "Crédito",
           "Teclado",
-          "Submarino"
+          "Mensagem"
         ],
         "difficulty": "medium"
       },
@@ -46428,7 +46428,7 @@
       },
       {
         "id": "wd049",
-        "target": "Kapalı Çarşı",
+        "target": "Kapalıçarşı",
         "taboo": [
           "İstanbul",
           "Pazarlık",
@@ -46865,7 +46865,7 @@
           "Buz",
           "Soğuk",
           "Noel Baba",
-          "Eskimo",
+          "Arktik",
           "Ayı"
         ],
         "difficulty": "medium"
@@ -48064,7 +48064,7 @@
         "id": "wd003",
         "target": "Muralla China",
         "taboo": [
-          "China",
+          "Pekín",
           "Larga",
           "Piedra",
           "Defensa",
@@ -49832,7 +49832,7 @@
           "Train",
           "Russie",
           "Moscou",
-          "Long",
+          "Sibérie",
           "Wagons"
         ],
         "difficulty": "hard"
@@ -51371,7 +51371,7 @@
           "Couch",
           "Invite",
           "Movie",
-          "Subscription"
+          "Hookup"
         ],
         "difficulty": "medium"
       },
@@ -51897,9 +51897,9 @@
         "taboo": [
           "Cheat",
           "Secret",
-          "Other",
+          "Affair",
           "Relationship",
-          "Hidden"
+          "Mistress"
         ],
         "difficulty": "medium"
       },
@@ -51922,8 +51922,8 @@
           "Sit",
           "Music",
           "Club",
-          "Birthday",
-          "Move"
+          "Chair",
+          "Stripper"
         ],
         "difficulty": "medium"
       },
@@ -52487,8 +52487,8 @@
           "Geçmiş",
           "İlişki",
           "Ayrılık",
-          "Önceki",
-          "Beraber"
+          "Unutamamak",
+          "Ex"
         ],
         "difficulty": "easy"
       },
@@ -52566,12 +52566,12 @@
       },
       {
         "id": "ad014",
-        "target": "Kör Randevu",
+        "target": "Görücü Usulü",
         "taboo": [
-          "Yabancı",
-          "Ayarlamak",
-          "Arkadaş",
-          "Restoran",
+          "Evlilik",
+          "Aile",
+          "Aracı",
+          "İstemek",
           "Tanışmak"
         ],
         "difficulty": "easy"
@@ -52619,7 +52619,7 @@
           "Dudak",
           "Makyaj",
           "Kırmızı",
-          "Tüp",
+          "Sürmek",
           "Öpücük"
         ],
         "difficulty": "easy"
@@ -52678,9 +52678,9 @@
         "taboo": [
           "Kucaklamak",
           "Sıcak",
-          "Kanepe",
-          "Yakın",
-          "Şefkat"
+          "Kollar",
+          "Hasret",
+          "Sıkıca"
         ],
         "difficulty": "easy"
       },
@@ -52848,7 +52848,7 @@
           "Daire",
           "Öpücük",
           "Parti",
-          "Göstermek"
+          "Doğruluk"
         ],
         "difficulty": "easy"
       },
@@ -53040,7 +53040,7 @@
           "Söz dinlemek",
           "Kontrol",
           "Korkmak",
-          "Bağımlı"
+          "Hanımcı"
         ],
         "difficulty": "medium"
       },
@@ -53154,7 +53154,7 @@
       },
       {
         "id": "ad063",
-        "target": "Yıldönümü",
+        "target": "Yıl Dönümü",
         "taboo": [
           "Sene",
           "Evlilik",
@@ -53408,7 +53408,7 @@
         "id": "ad084",
         "target": "Gönül Eğlendirmek",
         "taboo": [
-          "Kalp",
+          "Flört",
           "Ciddi",
           "Oyalamak",
           "Kandırmak",
@@ -53435,8 +53435,8 @@
           "Anlaşmak",
           "Uyumlu",
           "Arkadaş",
-          "Ortak",
-          "Sohbet"
+          "Frekans",
+          "Aynı"
         ],
         "difficulty": "medium"
       },
@@ -53460,7 +53460,7 @@
           "Rakı",
           "Şarkı",
           "Ud",
-          "Heyet"
+          "Keman"
         ],
         "difficulty": "hard"
       },
@@ -53592,7 +53592,7 @@
           "Treffen",
           "Unbekannt",
           "Verabredung",
-          "Fremd",
+          "Überraschung",
           "Restaurant"
         ],
         "difficulty": "easy"
@@ -53929,7 +53929,7 @@
           "Bett",
           "Kumpel",
           "Unverbindlich",
-          "Vorteile"
+          "Sex"
         ],
         "difficulty": "medium"
       },
@@ -54900,9 +54900,9 @@
         "taboo": [
           "Mesa",
           "Minutos",
-          "Rotar",
+          "Cambiar",
           "Solteros",
-          "Evento"
+          "Reloj"
         ],
         "difficulty": "hard"
       },
@@ -55166,7 +55166,7 @@
           "Silla",
           "Música",
           "Pagar",
-          "Nocturno"
+          "Striptease"
         ],
         "difficulty": "medium"
       },
@@ -55270,7 +55270,7 @@
         "id": "ad057",
         "target": "Noche de bodas",
         "taboo": [
-          "Boda",
+          "Novios",
           "Hotel",
           "Recién casados",
           "Cama",
@@ -55561,7 +55561,7 @@
           "Pies",
           "Obsesión",
           "Excitar",
-          "Raro",
+          "Fantasía",
           "Gustos"
         ],
         "difficulty": "medium"
@@ -56049,13 +56049,13 @@
       },
       {
         "id": "ad031",
-        "target": "Glisser dans les DM",
+        "target": "Envoyer un DM",
         "taboo": [
           "Instagram",
           "Message",
           "Privé",
           "Draguer",
-          "Discret"
+          "Répondre à une story"
         ],
         "difficulty": "medium"
       },
@@ -56174,8 +56174,8 @@
           "Couple",
           "Exclusif",
           "Règles",
-          "Autres",
-          "Ouvert"
+          "Fidélité",
+          "Jalousie"
         ],
         "difficulty": "medium"
       },
@@ -56750,7 +56750,7 @@
           "Amoureux",
           "Tomber",
           "Facilement",
-          "Souvent",
+          "Coup de foudre",
           "Légume"
         ],
         "difficulty": "hard"
@@ -56953,8 +56953,8 @@
         "target": "Amizade colorida",
         "taboo": [
           "Amigos",
-          "Benefícios",
-          "Rótulo",
+          "Ficar",
+          "Compromisso",
           "Casual",
           "Carinho"
         ],
@@ -57097,10 +57097,10 @@
         "target": "Friendzone",
         "taboo": [
           "Amigo",
-          "Zona",
+          "Só amizade",
           "Apaixonado",
           "Não rolar",
-          "Inglês"
+          "Rejeição"
         ],
         "difficulty": "hard"
       },
@@ -57301,8 +57301,8 @@
         "target": "Boy lixo",
         "taboo": [
           "Namorado",
-          "Ruim",
-          "Tratamento",
+          "Babaca",
+          "Vacilo",
           "Gíria",
           "Sofrência"
         ],
@@ -57408,11 +57408,11 @@
         "id": "ad053",
         "target": "Beijo técnico",
         "taboo": [
-          "Amigos",
-          "Testar",
+          "Atores",
+          "Cena",
           "Sem sentimento",
-          "Desculpa",
-          "Selinho"
+          "Novela",
+          "Boca"
         ],
         "difficulty": "medium"
       },
