@@ -3986,11 +3986,11 @@
         "id": "s151",
         "target": "Pazarlık",
         "taboo": [
-          "Pazar",
+          "Fiyat",
           "İndirim",
           "Satıcı",
           "Ucuz",
-          "Son fiyat"
+          "Anlaşmak"
         ],
         "difficulty": "medium"
       },
@@ -4118,9 +4118,9 @@
         "id": "s162",
         "target": "Kumbara",
         "taboo": [
-          "Harçlık",
+          "Para",
           "Biriktirmek",
-          "Bozuk para",
+          "Harçlık",
           "Kırmak",
           "Çocuk"
         ],
@@ -33026,7 +33026,7 @@
         "id": "pc025",
         "target": "Queen",
         "taboo": [
-          "We Will Rock You",
+          "İngiliz",
           "Grup",
           "Bohemian Rhapsody",
           "Rock",
@@ -56049,13 +56049,13 @@
       },
       {
         "id": "ad031",
-        "target": "Envoyer un DM",
+        "target": "Flirter par DM",
         "taboo": [
           "Instagram",
           "Message",
           "Privé",
           "Draguer",
-          "Répondre à une story"
+          "Story"
         ],
         "difficulty": "medium"
       },
@@ -57097,7 +57097,7 @@
         "target": "Friendzone",
         "taboo": [
           "Amigo",
-          "Só amizade",
+          "Paquera",
           "Apaixonado",
           "Não rolar",
           "Rejeição"
